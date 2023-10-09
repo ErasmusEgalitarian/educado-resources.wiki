@@ -32,4 +32,10 @@ If you're contributing code to our project, this pull request template streamlin
 
 For newcomers and contributors, understanding the repository structure is crucial. This file provides insights into how the files and directories are organized, helping everyone navigate the repository and find what they're looking for efficiently.
 
+### PULL REQUEST/MERGE GUIDE.md
+
+[Go to Merge guide](./MERGE_GUIDE.md)
+
+A good way to create a pull request without creating a lot of merge errors, conflicts, or overriding any file. Go to dev, create a copy of that branch that you name after your feature branch but add "merge" to the end. Then merge your feature branch into it, this will probably create multiple merge conflicts, but just ignore those for now. You'll then have a lot of changes to commit, but discard every file that you didn't work on. That way, you can also discard the files you merged from another branch with dependencies, as they would have to merge them on their own. When everything unrelated is discarded, resolve what conflicts are left, and commit/push into the branch that was just created for this pull request. You can then test your code as if it was on the dev branch, and if everything works, do the pull request to dev. This way the pull request won't have any merge problems, and it's a lot cleaner pull request.
+
 Feel free to explore these files, contribute to our project, and be part of our vibrant community. Your input is valuable to us, and together we can shape the future of ProjectX!
